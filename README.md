@@ -1,4 +1,5 @@
 # Netflix Content Performance Dashboard 🎬
+<img width="1336" height="763" alt="WhatsApp Image 2026-05-15 at 15 26 52" src="https://github.com/user-attachments/assets/334073d5-6e07-4ff6-8cb2-74edc89380ee" />
 
 ## Project Overview
 
